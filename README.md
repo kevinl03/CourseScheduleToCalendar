@@ -2,13 +2,15 @@
 
 Automatically create Google Calendar events from your assignment syllabus or CSV data. This tool helps you stay organized by importing all your assignment due dates, exams, and deadlines into Google Calendar with a single command.
 
+[![Calendar Automation](https://github.com/user-attachments/assets/eb7f7ecc-c4c5-4c7a-9802-af6c07db7d8f)](https://lh3.googleusercontent.com/gg-dl/ABS2GSngDhjoyGe4fb5BrotKR2lZqrUOs8XfrxRybCTD6EaeZvYlqmbvddxOqHQvAZq6R9UJWSVA-RqVar7KrfyCVyI0_kCP3xnhBX8a6CsniZ3JshELs72XowQY7dndCr4_Eb4glk1dG4qhufqXyVTXT2UQR2qITV8lp5-XBQSDYG9x6NeUxw=s1024-rj)
+
 ## Features
 
-- 📅 **Automated Calendar Events**: Create Google Calendar events from CSV data
-- 📊 **CSV Import**: Use Google Sheets or Excel to prepare your assignment data
-- 🔄 **Flexible Date Formats**: Supports multiple date/time formats
-- ⚙️ **Easy Setup**: Simple authentication flow with Google Calendar API
-- 🎯 **All-Day Events**: Support for both timed and all-day events
+- **Automated Calendar Events**: Create Google Calendar events from CSV data
+- **CSV Import**: Use Google Sheets or Excel to prepare your assignment data
+- **Flexible Date Formats**: Supports multiple date/time formats
+- **Easy Setup**: Simple authentication flow with Google Calendar API
+- **All-Day Events**: Support for both timed and all-day events
 
 ## Quick Start
 
@@ -77,7 +79,7 @@ On first run, you'll be asked to authenticate with Google. A browser window will
 
 ### 5. Verify Events
 
-Check your Google Calendar - all events should now be created! 🎉
+Check your Google Calendar - all events should now be created!
 
 ## Usage Examples
 
