@@ -1,0 +1,33 @@
+# Google API credentials and tokens
+credentials/
+!credentials/.gitkeep
+credential.json
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# CSV files (may contain personal data)
+*.csv
+!example_assignments.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
